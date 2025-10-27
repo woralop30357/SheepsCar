@@ -1,0 +1,138 @@
+/* Custom Styles */
+body {
+  scroll-behavior: smooth;
+}
+.car-card img {
+  transition: transform 0.3s ease;
+}
+.car-card:hover img {
+  transform: scale(1.1);
+}
+/* #logotext {
+  color: #18181b ;
+} */
+/* #logotext.dark-mode {
+  color: #f3f4f6 ;
+} */
+/* Dark mode styles */
+body.bg-gray-900,
+body.dark-mode {
+  background-color: #18181b !important;
+  color: #f3f4f6 !important;
+}
+body.bg-gray-900 #header,
+body.dark-mode #header {
+  background-color: #1f2937 !important;
+}
+body.bg-gray-900 .car-card,
+body.dark-mode .car-card {
+  background-color: #23272f !important;
+  color: #f3f4f6 !important;
+}
+body.bg-gray-900 .car-card h3,
+body.bg-gray-900 .car-card p,
+body.dark-mode .car-card h3,
+body.dark-mode .car-card p {
+  color: #f3f4f6 !important;
+}
+body.bg-gray-900 .car-card a,
+body.dark-mode .car-card a {
+  background-color: #2563eb !important;
+  color: #fff !important;
+}
+body.bg-gray-900 .car-card a:hover,
+body.dark-mode .car-card a:hover {
+  background-color: #1e40af !important;
+}
+body.bg-gray-900 #reviews,
+body.dark-mode #reviews {
+  background-color: #23272f !important;
+  color: #f3f4f6 !important;
+}
+body.bg-gray-900 #reviews .bg-white,
+body.dark-mode #reviews .bg-white {
+  background-color: #23272f !important;
+  color: #f3f4f6 !important;
+}
+body.bg-gray-900 #reviews h2,
+body.bg-gray-900 #reviews h4,
+body.bg-gray-900 #reviews p,
+body.dark-mode #reviews h2,
+body.dark-mode #reviews h4,
+body.dark-mode #reviews p {
+  color: #f3f4f6 !important;
+}
+body.bg-gray-900 #contact,
+body.dark-mode #contact {
+  background-color: #18181b !important;
+  color: #f3f4f6 !important;
+}
+
+/* Card animation */
+@keyframes cardHover {
+  0% { transform: scale(1); box-shadow: 0 2px 8px rgba(0,0,0,0.08);}
+  60% { transform: scale(1.06); box-shadow: 0 8px 24px rgba(37,99,235,0.18);}
+  100% { transform: scale(1); box-shadow: 0 8px 24px rgba(37,99,235,0.18);}
+}
+.car-card {
+  transition: transform 0.3s, box-shadow 0.3s, border 0.3s;
+  will-change: transform, box-shadow;
+}
+.car-card:hover {
+  animation: cardHover 0.4s forwards;
+  border: 2px solid #2563eb;
+}
+
+/* Button animation */
+@keyframes btnHover {
+  0% { box-shadow: 0 2px 8px rgba(37,99,235,0.08); transform: scale(1);}
+  60% { box-shadow: 0 8px 24px rgba(37,99,235,0.18); transform: scale(1.08);}
+  100% { box-shadow: 0 4px 16px rgba(37,99,235,0.18); transform: scale(1.05);}
+}
+.car-card a {
+  transition: background 0.3s, box-shadow 0.3s, transform 0.2s;
+  will-change: box-shadow, transform;
+}
+.car-card a:hover {
+  animation: btnHover 0.4s forwards;
+  background: #2563eb;
+  color: #fff;
+}
+
+/* Review card animation */
+@keyframes reviewHover {
+  0% { transform: scale(1); box-shadow: 0 2px 8px rgba(0,0,0,0.08);}
+  60% { transform: scale(1.03); box-shadow: 0 8px 24px rgba(37,99,235,0.12);}
+  100% { transform: scale(1.02); box-shadow: 0 8px 24px rgba(37,99,235,0.12);}
+}
+#reviews .bg-white {
+  transition: transform 0.3s, box-shadow 0.3s;
+  will-change: transform, box-shadow;
+}
+#reviews .bg-white:hover {
+  animation: reviewHover 0.4s forwards;
+  border: 2px solid #2563eb;
+}
+
+/* Animation for dark mode button */
+@keyframes darkBtnHover {
+  0% { background: #e5e7eb; color: #2563eb;}
+  100% { background: #2563eb; color: #fff;}
+}
+#dark-mode-btn {
+  transition: background 0.3s, color 0.3s;
+  background-color: #f3f4f6;
+}
+#dark-mode-btn:hover {
+  animation: darkBtnHover 0.3s forwards;
+}
+
+#logo {
+  transition: transform 0.3s;
+  animation: logo_move 2s infinite;
+}
+@keyframes logo_move {
+  0% { transform: scale(1.0); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1.0); }
+}
